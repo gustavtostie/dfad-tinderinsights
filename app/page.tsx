@@ -64,8 +64,8 @@ export default function TinderInsightsPage() {
         {/* PROFILE CARD */}
         <div className="bg-[#1a1a1a] border border-[#2a2a2a] rounded-xl p-6 mb-8">
           <div className="flex gap-5 items-start">
-            <div className="w-16 h-16 bg-[#2a2a2a] rounded-full flex items-center justify-center text-3xl shrink-0">
-              👤
+            <div className="w-16 h-16 rounded-full overflow-hidden shrink-0 border-2 border-[#ff4458]">
+              <img src="/henrik-moss.jpg" alt="Henrik Moss" className="w-full h-full object-cover object-top" />
             </div>
             <div className="flex-1">
               <h1 className="text-xl font-bold mb-1">Henrik Moss</h1>
